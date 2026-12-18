@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-18 13:36:31",
-  "us_10y_yield": 4.975,
-  "us_2y_yield": 4.285,
-  "usd_krw": 1344.96,
-  "kospi": 5150.48,
+  "fetched_at": "2026-12-18 18:36:39",
+  "us_10y_yield": 4.979,
+  "us_2y_yield": 4.287,
+  "usd_krw": 1341.14,
+  "kospi": 5153.6602,
   "kr_base_rate": 3.5,
-  "spread_10y_2y": 0.69,
-  "rate_diff_us_kr": 1.475
+  "spread_10y_2y": 0.692,
+  "rate_diff_us_kr": 1.479
 }
